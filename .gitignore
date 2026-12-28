@@ -1,0 +1,28 @@
+# Token & secrets (NEVER commit)
+.mineru_token
+*.token
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# MinerU conversion outputs & intermediate files
+*_md/
+_split_*/
+*.md.orig
+figures.json
+toc.json
+mineru_last_batch.txt
+mineru_batches/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
